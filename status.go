@@ -6,7 +6,7 @@ import (
 	"io"
 	"net/http"
 
-	"github.com/stapelberg/hmgo/internal/hm"
+	"github.com/jpicht/hmgo/internal/hm"
 )
 
 const statusTmplContents = `

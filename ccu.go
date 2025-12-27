@@ -17,14 +17,14 @@ import (
 	"github.com/gokrazy/gokrazy"
 	"github.com/prometheus/client_golang/prometheus"
 	"github.com/prometheus/client_golang/prometheus/promhttp"
-	"github.com/stapelberg/hmgo/internal/bidcos"
-	"github.com/stapelberg/hmgo/internal/gpio"
-	"github.com/stapelberg/hmgo/internal/hm"
-	"github.com/stapelberg/hmgo/internal/hm/heating"
-	"github.com/stapelberg/hmgo/internal/hm/power"
-	"github.com/stapelberg/hmgo/internal/hm/thermal"
-	"github.com/stapelberg/hmgo/internal/serial"
-	"github.com/stapelberg/hmgo/internal/uartgw"
+	"github.com/jpicht/hmgo/internal/bidcos"
+	"github.com/jpicht/hmgo/internal/gpio"
+	"github.com/jpicht/hmgo/internal/hm"
+	"github.com/jpicht/hmgo/internal/hm/heating"
+	"github.com/jpicht/hmgo/internal/hm/power"
+	"github.com/jpicht/hmgo/internal/hm/thermal"
+	"github.com/jpicht/hmgo/internal/serial"
+	"github.com/jpicht/hmgo/internal/uartgw"
 )
 
 // prometheus metrics

@@ -3,8 +3,8 @@ package power
 import (
 	"sync"
 
-	"github.com/stapelberg/hmgo/internal/bidcos"
-	"github.com/stapelberg/hmgo/internal/hm"
+	"github.com/jpicht/hmgo/internal/bidcos"
+	"github.com/jpicht/hmgo/internal/hm"
 )
 
 const (

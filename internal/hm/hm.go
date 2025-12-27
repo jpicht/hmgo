@@ -7,7 +7,7 @@ import (
 	"log"
 	"sync"
 
-	"github.com/stapelberg/hmgo/internal/bidcos"
+	"github.com/jpicht/hmgo/internal/bidcos"
 )
 
 const (

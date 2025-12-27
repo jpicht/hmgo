@@ -3,7 +3,7 @@ package heating
 import (
 	"sync"
 
-	"github.com/stapelberg/hmgo/internal/hm"
+	"github.com/jpicht/hmgo/internal/hm"
 )
 
 // channels

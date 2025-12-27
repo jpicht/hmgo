@@ -1,4 +1,4 @@
-module github.com/stapelberg/hmgo
+module github.com/jpicht/hmgo
 
 go 1.24
 

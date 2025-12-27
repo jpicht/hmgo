@@ -4,9 +4,9 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/stapelberg/hmgo/internal/bidcos"
-	"github.com/stapelberg/hmgo/internal/hm"
-	"github.com/stapelberg/hmgo/internal/hm/power"
+	"github.com/jpicht/hmgo/internal/bidcos"
+	"github.com/jpicht/hmgo/internal/hm"
+	"github.com/jpicht/hmgo/internal/hm/power"
 )
 
 type testGateway struct {

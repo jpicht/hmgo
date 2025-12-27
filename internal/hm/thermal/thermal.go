@@ -4,7 +4,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/stapelberg/hmgo/internal/hm"
+	"github.com/jpicht/hmgo/internal/hm"
 )
 
 const prometheusNamespace = "hmthermal"
